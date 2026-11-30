@@ -17,8 +17,12 @@ hide_title: true
   </div>
   <div class="profile-portrait">
     {% if site.author.avatar %}
-      {% assign portrait_path = site.author.avatar | prepend: '/images/' %}
-      <img src="{{ portrait_path | relative_url }}" alt="Portrait of {{ site.author.name | escape }}">
+      {% if site.author.avatar contains '://' %}
+        {% assign portrait_url = site.author.avatar %}
+      {% else %}
+        {% assign portrait_url = site.author.avatar | prepend: '/images/' | relative_url %}
+      {% endif %}
+      <img src="{{ portrait_url | escape }}" alt="Avatar of {{ site.author.name | escape }}">
     {% else %}
       <span class="portrait-initials" aria-hidden="true">JJ</span>
       <span class="portrait-label">Portrait to be added</span>
