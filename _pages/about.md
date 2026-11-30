@@ -10,7 +10,13 @@ hide_title: true
     <h1 class="page__title">{{ site.name | escape }}</h1>
     <p class="profile-role">{{ site.author.bio | escape }} @ {{ site.author.employer | escape }}</p>
     <p>I am Johnson, a robotics researcher focused on using control and optimization to develop autonomous robotic systems. My recent research explores combining Gaussian processes with autonomous robots for planning, model updating, and sampling in open outdoor environments to reconstruct temperature fields.</p>
-    <p>I welcome discussions about my research. You can reach me at <a href="mailto:johnsonji0602@gmail.com">johnsonji0602@gmail.com</a>.</p>
+    <p>I welcome discussions and would be happy to connect on LinkedIn!</p>
+    <p>Contact<br>
+      <a href="mailto:johnsonji0602@gmail.com">johnsonji0602@gmail.com</a>
+      {% if site.author.linkedin %}
+        · <a href="https://www.linkedin.com/in/{{ site.author.linkedin | escape }}">LinkedIn</a>
+      {% endif %}
+    </p>
     <div class="profile-actions">
       <a class="primary-link" href="{{ '/research/' | relative_url }}">Explore my research</a>
       <a href="{{ '/cv/' | relative_url }}">View my CV</a>
