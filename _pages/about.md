@@ -1,6 +1,6 @@
 ---
-title: Johnson Ji
-description: "Johnson Ji is a Mechatronics Engineering undergraduate at McMaster University working on robotics and autonomous systems."
+title: Johnson Haoran Ji
+description: "Johnson Haoran Ji is a Mechatronics Engineering undergraduate at McMaster University working on robotics and autonomous systems."
 permalink: /
 hide_title: true
 ---

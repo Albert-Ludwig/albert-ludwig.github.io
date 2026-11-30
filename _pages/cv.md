@@ -1,12 +1,12 @@
 ---
 title: CV
-description: "Curriculum vitae and academic profile of Johnson Ji."
+description: "Curriculum vitae and academic profile of Johnson Haoran Ji."
 permalink: /cv/
 hide_title: true
 ---
 
 <div class="cv-header" style="text-align: center;">
-  <h1>Haoran (Johnson) Ji</h1>
+  <h1>Johnson Haoran Ji</h1>
   <p>
     Toronto, ON |
     (+1) 647-564-1191 |

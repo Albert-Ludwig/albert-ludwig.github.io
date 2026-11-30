@@ -1,6 +1,6 @@
-# Johnson Ji · Academic website
+# Johnson Haoran Ji · Academic website
 
-Personal academic website for Johnson Ji, a Mechatronics Engineering undergraduate at McMaster University. The site uses [Academic Pages](https://github.com/academicpages/academicpages.github.io) and Jekyll.
+Personal academic website for Johnson Haoran Ji, a Mechatronics Engineering undergraduate at McMaster University. The site uses [Academic Pages](https://github.com/academicpages/academicpages.github.io) and Jekyll.
 
 **Website** [albert-ludwig.github.io](https://albert-ludwig.github.io)
 

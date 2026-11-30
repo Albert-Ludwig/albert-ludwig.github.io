@@ -1,15 +1,15 @@
 locale: en-US
 site_theme: default
-title: Johnson Ji
+title: Johnson Haoran Ji
 title_separator: "·"
-name: Johnson Ji
-description: "Johnson Ji studies Mechatronics Engineering at McMaster University and focuses on robotics and autonomous systems."
+name: Johnson Haoran Ji
+description: "Johnson Haoran Ji studies Mechatronics Engineering at McMaster University and focuses on robotics and autonomous systems."
 url: https://albert-ludwig.github.io
 baseurl: ""
 repository: Albert-Ludwig/albert-ludwig.github.io
 
 author:
-  name: Johnson Ji
+  name: Johnson Haoran Ji
   bio: Mechatronics Engineering undergraduate
   employer: McMaster University
   github: Albert-Ludwig
