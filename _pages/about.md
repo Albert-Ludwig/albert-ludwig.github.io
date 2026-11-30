@@ -11,8 +11,7 @@ hide_title: true
     <p class="profile-role">{{ site.author.bio | escape }} @ {{ site.author.employer | escape }}</p>
     <p>I am Johnson, a robotics researcher focused on using control and optimization to develop autonomous robotic systems. My recent research explores combining Gaussian processes with autonomous robots for planning, model updating, and sampling in open outdoor environments to reconstruct temperature fields.</p>
     <p>I welcome discussions and would be happy to connect on LinkedIn!</p>
-    <p>Contact<br>
-      <a href="mailto:johnsonji0602@gmail.com">johnsonji0602@gmail.com</a>
+    <p>Contact: <a href="mailto:johnsonji0602@gmail.com">johnsonji0602@gmail.com</a>
       {% if site.author.linkedin %}
         · <a href="https://www.linkedin.com/in/{{ site.author.linkedin | escape }}">LinkedIn</a>
       {% endif %}
@@ -22,9 +21,6 @@ hide_title: true
       <a href="{{ '/cv/' | relative_url }}">View my CV</a>
       {% if site.author.github %}
         <a href="https://github.com/{{ site.author.github | escape }}">GitHub</a>
-      {% endif %}
-      {% if site.author.linkedin %}
-        <a href="https://www.linkedin.com/in/{{ site.author.linkedin | escape }}">LinkedIn</a>
       {% endif %}
     </div>
   </div>
