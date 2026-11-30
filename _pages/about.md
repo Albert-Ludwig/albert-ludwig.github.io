@@ -8,7 +8,7 @@ hide_title: true
 <div class="profile-intro">
   <div>
     <h1 class="page__title">{{ site.name | escape }}</h1>
-    <p class="profile-role">{{ site.author.bio | escape }}<br>{{ site.author.employer | escape }}</p>
+    <p class="profile-role">{{ site.author.bio | escape }} @ {{ site.author.employer | escape }}</p>
     <p>I study robotics and autonomous systems, with an interest in how robots learn, plan, and act under uncertainty. My work spans social navigation on mobile robots, environmental sensing and path planning, and industrial robot control.</p>
     <div class="profile-actions">
       <a class="primary-link" href="{{ '/research/' | relative_url }}">Explore my research</a>
