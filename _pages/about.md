@@ -13,6 +13,9 @@ hide_title: true
     <div class="profile-actions">
       <a class="primary-link" href="{{ '/research/' | relative_url }}">Explore my research</a>
       <a href="{{ '/cv/' | relative_url }}">View my CV</a>
+      {% if site.author.github %}
+        <a href="https://github.com/{{ site.author.github | escape }}">GitHub</a>
+      {% endif %}
     </div>
   </div>
   <div class="profile-portrait">
