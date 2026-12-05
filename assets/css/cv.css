@@ -1,0 +1,53 @@
+.cv-experience-heading,
+.cv-award {
+    margin-top: 1rem;
+}
+
+.cv-experience-heading h3 {
+    margin: 0;
+}
+
+.cv-experience-line,
+.cv-award-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+}
+
+.cv-experience-detail,
+.cv-award-detail {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.cv-experience-date {
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+.cv-experience-separator,
+.cv-award-separator {
+    display: none;
+}
+
+.cv-award ul {
+    margin: 0.25rem 0 0;
+}
+
+@media (max-width: 640px) {
+    .cv-experience-line,
+    .cv-award-line {
+        display: block;
+    }
+
+    .cv-experience-detail,
+    .cv-award-detail {
+        white-space: normal;
+    }
+
+    .cv-experience-separator,
+    .cv-award-separator {
+        display: inline;
+    }
+}
