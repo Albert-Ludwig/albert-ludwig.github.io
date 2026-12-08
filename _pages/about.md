@@ -6,9 +6,30 @@ hide_title: true
 ---
 
 <div class="profile-intro">
-  <div>
-    <h1 class="page__title">{{ site.name | escape }}</h1>
-    <p class="profile-role">{{ site.author.bio | escape }} @ {{ site.author.employer | escape }}</p>
+  <div class="profile-banner">
+    <div class="profile-banner__bar" aria-hidden="true"></div>
+    <div class="profile-banner__body">
+      <div>
+        <h1 class="page__title profile-name">Albert Ludwig</h1>
+        <p class="profile-role">{{ site.author.bio | escape }} @ {{ site.author.employer | escape }}</p>
+      </div>
+      <div class="profile-subway" aria-hidden="true">
+        <div class="profile-subway__train">
+          <div class="profile-subway__car">
+            <span class="profile-subway__window"></span>
+            <span class="profile-subway__door"></span>
+            <span class="profile-subway__window"></span>
+          </div>
+          <div class="profile-subway__car profile-subway__car--front">
+            <span class="profile-subway__window"></span>
+            <span class="profile-subway__door"></span>
+            <span class="profile-subway__window"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="profile-summary">
     <p>I am Johnson, a robotics researcher focused on using control and optimization to develop autonomous robotic systems. My recent research explores combining Gaussian processes with autonomous robots for planning, model updating, and sampling in open outdoor environments to reconstruct temperature fields.</p>
     <p>I welcome discussions and would be happy to connect on LinkedIn!</p>
     <p>Contact: <a href="mailto:johnsonji0602@gmail.com">johnsonji0602@gmail.com</a>
@@ -23,19 +44,6 @@ hide_title: true
         <a href="https://github.com/{{ site.author.github | escape }}">GitHub</a>
       {% endif %}
     </div>
-  </div>
-  <div class="profile-portrait">
-    {% if site.author.avatar %}
-      {% if site.author.avatar contains '://' %}
-        {% assign portrait_url = site.author.avatar %}
-      {% else %}
-        {% assign portrait_url = site.author.avatar | prepend: '/images/' | relative_url %}
-      {% endif %}
-      <img src="{{ portrait_url | escape }}" alt="Avatar of {{ site.author.name | escape }}">
-    {% else %}
-      <span class="portrait-initials" aria-hidden="true">JJ</span>
-      <span class="portrait-label">Portrait to be added</span>
-    {% endif %}
   </div>
 </div>
 

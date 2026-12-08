@@ -1,3 +1,11 @@
+@font-face {
+  font-family: Courgette;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/courgette-latin.woff2') format('woff2');
+}
+
 .academic-site {
   --profile-surface: #ffffff;
   --profile-panel: #f1f5f6;
@@ -181,27 +189,153 @@
     margin-top: 0;
   }
 
-  .profile-intro {
+  .profile-banner {
+    overflow: hidden;
+    border: 2px solid #9fb3d2;
+    border-radius: clamp(1rem, 3vw, 1.7rem);
+    background: linear-gradient(135deg, #edf2fb, #d5e1f3);
+  }
+
+  .profile-banner__bar {
+    display: flex;
+    align-items: center;
+    min-height: clamp(2rem, 4vw, 2.8rem);
+    padding-inline: 1.15rem;
+    border-bottom: 1px solid #b4c5df;
+    background: #dce6f7;
+
+    &::before {
+      width: 0.55rem;
+      height: 0.55rem;
+      border-radius: 50%;
+      background: #6280ae;
+      box-shadow: 1rem 0 #829bc1, 2rem 0 #a0b4d3;
+      content: '';
+    }
+  }
+
+  .profile-banner__body {
     display: grid;
-    align-items: start;
-    gap: clamp(1.75rem, 5vw, 4.25rem);
+    align-items: center;
+    gap: clamp(1.35rem, 4vw, 2.75rem);
     grid-template-columns: minmax(0, 1fr);
+    padding: clamp(1.15rem, 4vw, 3rem);
   }
 
-  .profile-intro h1 {
-    font-size: clamp(1.65rem, 4.5vw, 3.25rem);
-    margin-bottom: 0.8rem;
+  .profile-name {
+    margin-bottom: 0.5rem;
+    color: #142b50;
+    font: 400 clamp(2.2rem, 6.2vw, 4.6rem)/1.15 Courgette, Georgia, serif;
+    letter-spacing: -0.025em;
+    overflow-wrap: normal;
+    animation: profile-name-glow 4.8s ease-in-out infinite;
   }
 
-  .profile-role {
-    color: var(--profile-accent-strong);
-    font-size: 1.18rem;
+  .profile-banner .profile-role {
+    margin: 0;
+    color: #34547b;
+    font-size: clamp(1rem, 2vw, 1.45rem);
     font-weight: 600;
-    line-height: 1.5;
+    line-height: 1.45;
   }
 
-  .profile-intro p {
-    max-width: 60ch;
+  .profile-subway {
+    position: relative;
+    isolation: isolate;
+    width: min(100%, 23rem);
+    aspect-ratio: 1.65;
+    overflow: hidden;
+    border: 1px solid #a9bbd8;
+    border-radius: clamp(0.65rem, 2vw, 1.1rem);
+    background: linear-gradient(180deg, #e7eef9 0%, #d9e5f7 71%, #cfddf0 71%);
+
+    &::before {
+      position: absolute;
+      inset: 26% 12% 29%;
+      border: 1px solid #b4c7e1;
+      border-bottom: 0;
+      border-radius: 0.6rem 0.6rem 0 0;
+      background: linear-gradient(180deg, #ecf2fb, #d7e3f5);
+      content: '';
+    }
+
+    &::after {
+      position: absolute;
+      inset: auto 0 23%;
+      height: 5%;
+      border-block: 2px solid #7891b7;
+      background: repeating-linear-gradient(105deg, transparent 0 12px, #a1b5d2 12px 15px);
+      content: '';
+    }
+  }
+
+  .profile-subway__train {
+    position: absolute;
+    z-index: 1;
+    bottom: 28%;
+    left: 0;
+    display: flex;
+    gap: 2%;
+    width: 76%;
+    height: 24%;
+    animation: profile-subway-pass 8s linear -3.9s infinite;
+  }
+
+  .profile-subway__car {
+    position: relative;
+    display: grid;
+    flex: 1;
+    grid-template-columns: 1fr 0.75fr 1fr;
+    gap: 8%;
+    min-width: 0;
+    padding: 6% 9% 4%;
+    border: 1px solid #48648c;
+    border-radius: 0.36rem 0.36rem 0.2rem 0.2rem;
+    background: linear-gradient(180deg, #f5f8fd 0 61%, #537db3 61% 81%, #e8effa 81%);
+
+    &::after {
+      position: absolute;
+      inset: 100% 10% auto;
+      height: 0.27rem;
+      background: radial-gradient(ellipse at top, #2e4569 53%, transparent 58%) 0 0 / 50% 100% repeat-x;
+      content: '';
+    }
+  }
+
+  .profile-subway__car--front {
+    border-top-right-radius: 0.9rem;
+
+    &::before {
+      position: absolute;
+      right: 4%;
+      bottom: 25%;
+      width: 5%;
+      height: 9%;
+      border-radius: 50%;
+      background: #fff4c7;
+      content: '';
+    }
+  }
+
+  .profile-subway__window,
+  .profile-subway__door {
+    border-radius: 0.13rem;
+    background: #36557e;
+  }
+
+  .profile-subway__window {
+    align-self: start;
+    height: 60%;
+  }
+
+  .profile-subway__door {
+    border: 1px solid #7390b6;
+    background: linear-gradient(90deg, #486890 0 46%, #cbd9ec 46% 54%, #486890 54%);
+  }
+
+  .profile-summary {
+    max-width: var(--profile-measure);
+    margin-top: clamp(1.45rem, 4vw, 2.5rem);
   }
 
   .profile-actions {
@@ -228,36 +362,6 @@
     color: var(--profile-accent-text);
     background: var(--profile-accent-strong);
     text-decoration: none;
-  }
-
-  .profile-portrait {
-    display: grid;
-    align-content: center;
-    justify-items: center;
-    width: min(100%, 13rem);
-    aspect-ratio: 1;
-    overflow: hidden;
-    border: 1px solid var(--profile-border);
-    border-radius: 0.5rem;
-    background: var(--profile-panel);
-  }
-
-  .profile-portrait img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-
-  .portrait-initials {
-    color: var(--profile-accent-strong);
-    font: 500 4rem/1.1 Georgia, serif;
-    letter-spacing: -0.07em;
-  }
-
-  .portrait-label {
-    margin-top: 0.65rem;
-    color: var(--profile-muted);
-    font-size: 0.875rem;
   }
 
   .content-section {
@@ -412,13 +516,28 @@
 }
 
 @media (min-width: 43rem) {
-  .academic-site .profile-intro {
-    grid-template-columns: minmax(0, 1fr) minmax(11rem, 17rem);
+  .academic-site .profile-banner__body {
+    grid-template-columns: minmax(0, 1fr) minmax(11rem, 34%);
+  }
+}
+
+@keyframes profile-name-glow {
+  0%, 100% {
+    text-shadow: 0 0 0.2rem rgb(255 255 255 / 65%);
   }
 
-  .academic-site .profile-portrait {
-    justify-self: end;
-    width: 100%;
+  50% {
+    text-shadow: 0 0 0.4rem #ffffff, 0 0 1.25rem #77a5ef;
+  }
+}
+
+@keyframes profile-subway-pass {
+  from {
+    transform: translateX(-103%);
+  }
+
+  to {
+    transform: translateX(134%);
   }
 }
 
@@ -440,5 +559,14 @@
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .academic-site .profile-name,
+  .academic-site .profile-subway__train {
+    animation: none;
+  }
+
+  .academic-site .profile-subway__train {
+    left: 12%;
   }
 }
